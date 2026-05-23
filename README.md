@@ -8,9 +8,9 @@ Built for the **Mawai Assignment** — FastAPI, LangGraph, ChromaDB, and a layer
 
 ## Screenshots
 
-| Upload & document library | Chat with citations | API documentation |
-|---|---|---|
-| ![Upload documents](docs/screenshots/01-upload-documents.png) | ![Chat with citations](docs/screenshots/02-chat-with-citations.png) | ![Swagger API docs](docs/screenshots/03-api-docs.png) |
+| Upload & document library | Chat with citations |
+|---|---|
+| ![Upload documents](docs/screenshots/01-upload-documents.png) | ![Chat with citations](docs/screenshots/02-chat-with-citations.png) |
 
 **Live URLs (after starting the server):**
 
